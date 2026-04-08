@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/tituloTela"
+        android:layout_width="379dp"
+        android:layout_height="wrap_content"
+        android:text="Tarefas Acadêmicas"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/titulo"
+        android:layout_width="379dp"
+        android:layout_height="48dp"
+        android:hint="Título"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tituloTela" />
+
+    <EditText
+        android:id="@+id/disciplina"
+        android:layout_width="379dp"
+        android:layout_height="48dp"
+        android:hint="Disciplina"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/titulo" />
+
+    <EditText
+        android:id="@+id/data"
+        android:layout_width="379dp"
+        android:layout_height="48dp"
+        android:hint="Data de entrega"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/disciplina" />
+
+    <Spinner
+        android:id="@+id/prioridade"
+        android:layout_width="379dp"
+        android:layout_height="48dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/data" />
+
+    <EditText
+        android:id="@+id/descricao"
+        android:layout_width="379dp"
+        android:layout_height="48dp"
+        android:hint="Descrição"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/prioridade" />
+
+    <RadioGroup
+        android:id="@+id/statusGroup"
+        android:layout_width="379dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="112dp"
+        android:orientation="horizontal"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/descricao">
+
+        <RadioButton
+            android:id="@+id/pendente"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pendente" />
+
+        <RadioButton
+            android:id="@+id/concluida"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Concluída" />
+
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/salvar"
+        android:layout_width="379dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="16dp"
+        android:text="Salvar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/statusGroup" />
+
+    <Spinner
+        android:id="@+id/filtro"
+        android:layout_width="379dp"
+        android:layout_height="48dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/salvar" />
+
+    <ListView
+        android:id="@+id/lista"
+        android:layout_width="379dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/filtro" />
+
+    <androidx.constraintlayout.widget.Guideline android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <androidx.constraintlayout.widget.Guideline android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
